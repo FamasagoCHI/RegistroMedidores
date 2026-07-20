@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Meter Register</string>
+    <string name="titulo_registro">Meter Registration</string>
+    <string name="titulo_lista">Meter Records</string>
+    <string name="valor_medidor">Meter value</string>
+    <string name="fecha">Date (DD-MM-YYYY)</string>
+    <string name="tipo_medidor">Meter type</string>
+    <string name="guardar">Save reading</string>
+    <string name="sin_registros">No readings registered.</string>
+    <string name="eliminar">Delete reading</string>
+    <string name="agregar">Add reading</string>
+    <string name="agua">Water</string>
+    <string name="luz">Electricity</string>
+    <string name="gas">Gas</string>
+    <string name="etiqueta_valor">Value: %1$s</string>
+    <string name="etiqueta_fecha">Date: %1$s</string>
+    <string name="seleccionar_fecha">Select date</string>
+    <string name="aceptar">Accept</string>
+    <string name="cancelar">Cancel</string>
+    <string name="confirmar_eliminacion">Confirm deletion</string>
+    <string name="mensaje_eliminacion">Do you want to delete this reading?</string>
+    <string name="error_valor_vacio">You must enter the meter value.</string>
+    <string name="error_valor_numerico">The entered value must be numeric.</string>
+    <string name="error_valor_positivo">The value must be greater than zero.</string>
+    <string name="error_fecha_vacia">You must select a date.</string>
+    <string name="error_fecha_futura">Future dates are not allowed.</string>
+    <string name="error_registro_duplicado">A reading for this service already exists on the selected date.</string>
+</resources>

@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Registro Medidores</string>
+    <string name="titulo_registro">Registro de medición</string>
+    <string name="titulo_lista">Registro de medidores</string>
+    <string name="valor_medidor">Valor del medidor</string>
+    <string name="fecha">Fecha (DD-MM-AAAA)</string>
+    <string name="tipo_medidor">Tipo de medidor</string>
+    <string name="guardar">Guardar medición</string>
+    <string name="sin_registros">No existen mediciones registradas.</string>
+    <string name="eliminar">Eliminar medición</string>
+    <string name="agregar">Agregar medición</string>
+    <string name="agua">Agua</string>
+    <string name="luz">Luz</string>
+    <string name="gas">Gas</string>
+    <string name="etiqueta_valor">Valor: %1$s</string>
+    <string name="etiqueta_fecha">Fecha: %1$s</string>
+    <string name="seleccionar_fecha">Seleccionar fecha</string>
+    <string name="aceptar">Aceptar</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="confirmar_eliminacion">Confirmar eliminación</string>
+    <string name="mensaje_eliminacion">¿Desea eliminar esta medición?</string>
+    <string name="error_valor_vacio">Debe ingresar el valor del medidor.</string>
+    <string name="error_valor_numerico">El valor ingresado debe ser numérico.</string>
+    <string name="error_valor_positivo">El valor debe ser mayor que cero.</string>
+    <string name="error_fecha_vacia">Debe seleccionar la fecha.</string>
+    <string name="error_fecha_futura">No se permiten fechas futuras.</string>
+    <string name="error_registro_duplicado">Ya existe una medición de este servicio para la fecha seleccionada.</string>
+</resources>
